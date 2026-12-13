@@ -4,7 +4,7 @@
 **Actuellement:**
 * Fichier base de données type pour les restaurants
 
-** En prévision:**
+**En prévision:**
 * Base de donnée avec plus d'informations
 * Back-end lien carte - restau
 * Plateforme de représentation de la carte et de formulaire pour entrer des restaurants, noter des restaurants déjà référencés
