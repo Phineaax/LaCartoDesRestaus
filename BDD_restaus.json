@@ -1,0 +1,7 @@
+{
+	"Restaurants":[
+		{
+			"nom":"Foyer ENC", "type":"Strip club", "prix_moyen":5, "prix_min":0, "prix_max":10000, "note":5, "localisation":"65, rue de Richelieu, 75002 Paris"
+		}
+	]
+}
