@@ -9,5 +9,8 @@
 		{
 			"restau_id":"r003", "nom":"Omusubi Gonbei", "type":"Corner à onigiri", "prix_moyen":5.20, "prix_min":4.50, "prix_max":10, "note":null, "localisation":"65, rue de Richelieu, 75002 Paris"
 		}
+		{
+			"restau_id":"r004", "nom":"Mama Curry", "type":"Corner à curry japonais", "prix_moyen":12.50, "prix_min":8.50, "prix_max": 23, "note":null, "localisation":"13, rue Rameau, 75002 Paris"
+		}
 	]
 }
