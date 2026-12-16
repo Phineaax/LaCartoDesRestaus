@@ -3,5 +3,14 @@
 		{
 			"pers_id":"p001", "nom":"Charles", "mail_chartes":"charles.planque@chartes.psl.eu"
 		}
+		
+		{ 	"pers_id":"p002", "nom":"Chiara", "mail_chartes":"chiara.tedesco@chartes.psl.eu"
+
+		}
+
+		{ "pers_id":"p003", "nom":"Ed", "mail" : "thecoolkided@gmail.com"
+
+		{
+		
 	]
 }
