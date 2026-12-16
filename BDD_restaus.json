@@ -1,7 +1,13 @@
 {
 	"Restaurants":[
 		{
-			"nom":"Foyer ENC", "type":"Strip club", "prix_moyen":5, "prix_min":0, "prix_max":10000, "note":5, "localisation":"65, rue de Richelieu, 75002 Paris"
+			"restau_id":"r001", "nom":"Foyer ENC", "type":"Strip club", "prix_moyen":0, "prix_min":0, "prix_max":0, "note":null, "localisation":"65, rue de Richelieu, 75002 Paris"
+		},
+		{
+			"restau_id":"r002", "nom":"Picard", "type":"Supérette", "prix_moyen":4, "prix_min":2.60, "prix_max":7, "note":null, "localisation":"6 rue du 4-Septembre"
+		},
+		{
+			"restau_id":"r003", "nom":"Omusubi Gonbei", "type":"Corner à onigiri", "prix_moyen":5.20, "prix_min":4.50, "prix_max":10, "note":null, "localisation":"65, rue de Richelieu, 75002 Paris"
 		}
 	]
 }
