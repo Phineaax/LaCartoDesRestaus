@@ -3,5 +3,8 @@
 		{"restau_id":"r001", "pers_id":"p001", "note":4},
 		{"restau_id":"r002", "pers_id":"p001", "note":4},
 		{"restau_id":"r001", "pers_id":"p001", "note":3.5}
+		{"restau_id":"r001", "pers_id":"pOO3", "note":3.5}
+		{"restau_id":"r002", "pers_id":"pOO3", "note":4}
+		{"restau_id":"r003", "pers_id":"pOO3", "note":3.5}
 	]
 }
